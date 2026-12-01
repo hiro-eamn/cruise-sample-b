@@ -62,6 +62,18 @@ footer .wrap{padding-block:28px}
 footer p{max-width:none;margin:0 0 8px}
 footer .tel b{font-size:24px}
 footer .disclaimer{opacity:.8;font-size:12px;margin-top:14px}
+
+.more{font:inherit;font-size:14px;font-weight:700;color:var(--sea);background:var(--paper);border:1px solid var(--sea);padding:6px 16px;margin-top:12px;cursor:pointer}
+.more:hover,.more:focus-visible{background:var(--sea);color:#fff}
+.pop{border:0;padding:0;width:min(680px,calc(100vw - 32px));max-height:calc(100vh - 48px);color:var(--ink);background:var(--paper);box-shadow:0 12px 40px rgba(12,45,78,.35)}
+.pop::backdrop{background:rgba(12,45,78,.6)}
+.pop-in{padding:24px 24px 20px}
+.pop h3{font-family:var(--display);font-size:22px;border-bottom:2px solid var(--navy);padding-bottom:6px;margin-bottom:14px}
+.pop img{display:block;width:100%;height:auto;margin-bottom:6px}
+.pop .cap{font-size:13px;color:var(--mute);margin-bottom:12px}
+.pop table{margin-bottom:12px}
+.pop form{text-align:right;margin-top:8px}
+@media print{.scroll{overflow:visible}.itin{min-width:0}.itin td:nth-child(2),.itin td:nth-child(5){white-space:normal}}
 </style>
 
 <header class="topbar"><div class="wrap">
@@ -111,42 +123,49 @@ footer .disclaimer{opacity:.8;font-size:12px;margin-top:14px}
       <figcaption>サグラダ・ファミリアの内部（バルセロナ）</figcaption>
       <h3>バルセロナ（スペイン）</h3>
       <p>クルーズの発着地。建築家サルバドール・ダリの代表作、サグラダ・ファミリアに入場し、森のように柱が伸びる聖堂内部をご覧いただきます。</p>
+      <button type="button" class="more" data-port="1">詳しく見る</button>
     </figure>
     <figure class="port">
       <img src="port-02.jpg" alt="丘の上に建つノートルダム・ド・ラ・ガルド大聖堂">
       <figcaption>丘の上に建つノートルダム・ド・ラ・ガルド大聖堂（マルセイユ）</figcaption>
       <h3>マルセイユ（フランス）</h3>
       <p>フランス最大の港町。街を見守る大聖堂と、漁船やヨットが並ぶ旧港を散策します。</p>
+      <button type="button" class="more" data-port="2">詳しく見る</button>
     </figure>
     <figure class="port">
       <img src="port-03.jpg" alt="ヨットが停泊するモナコの港">
       <figcaption>ヨットが停泊するモナコの港</figcaption>
       <h3>モナコ（モナコ公国）</h3>
       <p>世界で2番目に小さな国。大公宮殿（入場）やモナコ大聖堂、華やかなカジノ広場を訪れます。</p>
+      <button type="button" class="more" data-port="3">詳しく見る</button>
     </figure>
     <figure class="port">
       <img src="port-04.jpg" alt="古代ローマの円形闘技場コロッセオ">
       <figcaption>古代ローマの円形闘技場コロッセオ（ローマ）</figcaption>
       <h3>ローマ（イタリア）</h3>
       <p>チビタベッキア港から専用バスで永遠の都へ。コロッセオに入場し、トレビの泉、スペイン広場をめぐります。</p>
+      <button type="button" class="more" data-port="4">詳しく見る</button>
     </figure>
     <figure class="port">
       <img src="port-05.jpg" alt="ポンペイ遺跡とヴェスヴィオ山">
       <figcaption>ポンペイ遺跡とヴェスヴィオ山（ナポリ近郊）</figcaption>
       <h3>ナポリ（イタリア）</h3>
       <p>火山の噴火で埋もれた古代都市、世界遺産ポンペイ遺跡へご案内。昼食は本場のナポリピッツァをどうぞ。</p>
+      <button type="button" class="more" data-port="5">詳しく見る</button>
     </figure>
     <figure class="port">
       <img src="port-06.jpg" alt="夕暮れのグランド・ハーバー">
       <figcaption>夕暮れのグランド・ハーバー（バレッタ）</figcaption>
       <h3>バレッタ（マルタ）</h3>
       <p>街全体が世界遺算に登録された城塞都市。聖ヨハネ大聖堂と、港を一望するアッパー・バラッカ・ガーデンを訪れます。</p>
+      <button type="button" class="more" data-port="6">詳しく見る</button>
     </figure>
     <figure class="port">
       <img src="port-07.jpg" alt="海辺に建つパルマ大聖堂">
       <figcaption>海辺に建つパルマ大聖堂（パルマ・デ・マヨルカ）</figcaption>
       <h3>パルマ・デ・マヨルカ（スペイン）</h3>
       <p>地中海に浮かぶマヨルカ島の中心都市。ゴシック様式の大聖堂と、丘の上のベルベル城を見学します。</p>
+      <button type="button" class="more" data-port="7">詳しく見る</button>
     </figure>
   </div>
 </div></section>
@@ -197,6 +216,7 @@ footer .disclaimer{opacity:.8;font-size:12px;margin-top:14px}
       <tr><th>就航</th><td>2022年</td></tr>
     </tbody>
   </table></div>
+  <button type="button" class="more" id="open-cabin">客室の設備・見取り図を見る</button>
 </div></section>
 
 <section class="tint"><div class="wrap">
@@ -214,6 +234,7 @@ footer .disclaimer{opacity:.8;font-size:12px;margin-top:14px}
       <tr><th>お申し込み締切</th><td>2027年3月30日（火）</td></tr>
     </tbody>
   </table></div>
+  <button type="button" class="more" id="open-cancel">取消料について</button>
 </div></section>
 
 <section><div class="wrap">
@@ -268,6 +289,73 @@ footer .disclaimer{opacity:.8;font-size:12px;margin-top:14px}
     </tbody>
   </table></div>
 </div></section>
+
+<dialog class="pop" id="dlg-cancel"><div class="pop-in">
+  <h3>取消料について</h3>
+  <p>お申し込み後、お客様のご都合で旅行を取り消される場合は、お取り消しの日に応じて下記の取消料を申し受けます。</p>
+  <div class="scroll"><table>
+    <thead><tr><th>お取り消しの日（2027年）</th><th>取消料</th><th>旅行代金998,000円の場合</th></tr></thead>
+    <tbody>
+      <tr><td>2月9日（火）〜3月10日（水）</td><td>旅行代金の10%</td><td class="num">99,800円</td></tr>
+      <tr><td>3月11日（木）〜4月9日（金）</td><td>旅行代金の20%</td><td class="num">189,600円</td></tr>
+      <tr><td>4月10日（土）〜4月25日（日）</td><td>旅行代金の40%</td><td class="num">399,200円</td></tr>
+      <tr><td>4月25日（日）〜5月9日（日）</td><td>旅行代金の80%</td><td class="num">798,400円</td></tr>
+      <tr><td>5月10日（月）ご出発当日、または無連絡でのご不参加</td><td>旅行代金の100%</td><td class="num">998,000円</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">※2月8日（月）までのお取り消しには、取消料はかかりません。</p>
+  <form method="dialog"><button class="more">閉じる</button></form>
+</div></dialog>
+<dialog class="pop" id="dlg-port"><div class="pop-in">
+  <h3 id="port-name"></h3>
+  <img id="port-img" src="" alt="">
+  <p class="cap" id="port-cap"></p>
+  <div class="scroll"><table><tbody>
+    <tr><th>観光の所要時間</th><td id="port-time"></td></tr>
+    <tr><th>歩く距離の目安</th><td id="port-walk"></td></tr>
+    <tr><th>ひとこと</th><td id="port-memo"></td></tr>
+  </tbody></table></div>
+  <form method="dialog"><button class="more">閉じる</button></form>
+</div></dialog>
+<dialog class="pop" id="dlg-cabin"><div class="pop-in">
+  <div id="cabin-body"></div>
+  <form method="dialog"><button class="more">閉じる</button></form>
+</div></dialog>
+<script>
+(function(){
+  var IMG = "";
+  var PORTS = {
+    "1": {name:"バルセロナ（スペイン）", img:"port-01.jpg", cap:"サグラダ・ファミリアの内部（バルセロナ）", time:"約4時間", walk:"約3km", memo:"サグラダ・ファミリアは、肩や膝の出る服装では入場できない場合があります。"},
+    "2": {name:"マルセイユ（フランス）", img:"port-02.jpg", cap:"丘の上に建つノートルダム・ド・ラ・ガルド大聖堂（マルセイユ）", time:"約5時間", walk:"約3km", memo:"大聖堂へは坂道と階段があります。歩きやすい靴でお出かけください。"},
+    "3": {name:"モナコ（モナコ公国）", img:"port-03.jpg", cap:"ヨットが停泊するモナコの港", time:"約5時間", walk:"約4km", memo:"世界で3番目に小さな国で、面積は約2平方キロメートル。坂道の多い街です。"},
+    "4": {name:"ローマ（イタリア）", img:"port-04.jpg", cap:"古代ローマの円形闘技場コロッセオ（ローマ）", time:"約9時間", walk:"約5km", memo:"チビタベッキア港からローマ市内までは、専用バスで約60分です。"},
+    "5": {name:"ナポリ（イタリア）", img:"port-05.jpg", cap:"ポンペイ遺跡とヴェスヴィオ山（ナポリ近郊）", time:"約5時間", walk:"約3km", memo:"遺跡の中は石畳で日陰が少ないため、帽子と飲み物をお持ちください。"},
+    "6": {name:"バレッタ（マルタ）", img:"port-07.jpg", cap:"夕暮れのグランド・ハーバー（バレッタ）", time:"約8時間", walk:"約4km", memo:"聖ヨハネ大聖堂は、肩の出る服装やヒールの細い靴では入場できません。"},
+    "7": {name:"パルマ・デ・マヨルカ（スペイン）", img:"port-07.jpg", cap:"海辺に建つパルマ大聖堂（パルマ・デ・マヨルカ）", time:"約5時間", walk:"約3km", memo:"ベルベル城へは専用バスで上がります。城からはパルマの街と海を一望できます。"}
+  };
+  var $ = function(id){ return document.getElementById(id); };
+  document.querySelectorAll("[data-port]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var p = PORTS[btn.getAttribute("data-port")];
+      $("port-name").textContent = p.name;
+      $("port-img").src = IMG + p.img; $("port-img").alt = p.cap;
+      $("port-cap").textContent = p.cap;
+      $("port-time").textContent = p.time;
+      $("port-walk").textContent = p.walk;
+      $("port-memo").textContent = p.memo;
+      $("dlg-port").showModal();
+    });
+  });
+  $("open-cancel").addEventListener("click", function(){ $("dlg-cancel").showModal(); });
+  $("open-cabin").addEventListener("click", function(){
+    fetch("cabin.html").then(function(r){ return r.text(); }).then(function(h){
+      $("cabin-body").innerHTML = h;
+    }).catch(function(){
+      $("cabin-body").innerHTML = "<p>客室情報を読み込めませんでした。</p>";
+    }).then(function(){ $("dlg-cabin").showModal(); });
+  });
+})();
+</script>
 
 <footer><div class="wrap">
   <p class="brand">あおなみ旅行社</p>
